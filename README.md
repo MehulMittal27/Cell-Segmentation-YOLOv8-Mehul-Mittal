@@ -5,7 +5,7 @@ An end-to-end deep learning project for cell segmentation using YOLOv8 instance 
 ## Author
 **Mehul Mittal**  
 AI/ML Engineer | Data Engineer  
-📧 mehul.mittal@example.com
+📧 mehulmittal1299@gmail.com
 
 ## Overview
 
